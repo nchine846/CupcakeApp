@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/startFragment">
+
+    <fragment
+        android:id="@+id/startFragment"
+        android:name="com.example.cupcakeapp.ui.StartFragment"
+        android:label="Start">
+        <action
+            android:id="@+id/action_start_to_flavor"
+            app:destination="@id/flavorFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/flavorFragment"
+        android:name="com.example.cupcakeapp.ui.FlavorFragment"
+        android:label="Flavor">
+        <action
+            android:id="@+id/action_flavor_to_pickup"
+            app:destination="@id/pickupFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/pickupFragment"
+        android:name="com.example.cupcakeapp.ui.PickupFragment"
+        android:label="Pickup">
+        <action
+            android:id="@+id/action_pickup_to_summary"
+            app:destination="@id/summaryFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/summaryFragment"
+        android:name="com.example.cupcakeapp.ui.SummaryFragment"
+        android:label="Summary"/>
+
+</navigation>
